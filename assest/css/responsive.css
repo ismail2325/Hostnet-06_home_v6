@@ -1,0 +1,1731 @@
+/*
+################
+               start media screen and (max-width:1600px) 
+################
+*/
+@media screen and (max-width:1600px){
+
+.domain-btn {
+    right: 435px;
+}
+
+.mail-icon {
+    right: 260px;
+}
+
+}
+
+
+
+/*
+################
+               start media screen and (max-width:1400px) 
+################
+*/
+@media screen and (max-width:1441px){
+
+.domain-btn {
+    right: 340px;
+}
+
+.mail-icon {
+    right: 160px;
+}
+
+}
+
+
+/*
+################
+               start media screen and (max-width:1278px) 
+################
+*/
+@media screen and (max-width:1278px){
+
+.domain-btn {
+    right: 284px;
+}
+.mail-icon {
+    right: 100px;
+}
+
+}
+
+
+
+
+
+/*
+################
+               start media screen and (max-width:1200px) 
+################
+*/
+@media screen and (max-width:1200px){
+
+
+.feature-content {
+    margin-top: -285px;
+}
+
+.Search-Domain {
+    margin-top: 100px;
+}
+
+.feedback-section {
+    margin-top: 0px;
+}
+
+.mail-icon {
+    right: 60px;
+}
+
+.domain-btn {
+    right: 240px;
+}
+
+}
+
+/*
+################
+               start media screen and (max-width:992px) 
+################
+*/
+
+@media only screen and (max-width: 992px) {
+
+    /* ====================Home section starts====================  */
+
+.left-side h1 {
+    font-size: 55px;
+    margin-top: 50px;
+    line-height: 65px;
+}
+
+.home-section {
+    background-size: cover;
+    height: 670px;
+}
+
+.right-side img {
+    width: 360px;
+}
+
+.left-side p {
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.left-side {
+    margin-left: 10px;
+}
+
+.header-btn-left {
+    margin-bottom: 57px;
+    margin-top: 50px;
+
+}
+
+.right-side {
+    margin-top: 50px;
+
+}
+
+
+/* ====================Home section ends====================  */
+/* <!-- ===============feature-content section starts=============== --> */
+
+.feature-content {
+    height: 200px;
+    margin-top: -127px;
+}
+
+.feature-content .icon-1 .text-body h3 {
+    font-size: 15px;
+    line-height: 25px;
+}
+
+.feature-content .icon-1 .text-body p {
+    font-size: 11px;
+    padding-top: 5px;
+    line-height: 21px;
+}
+/* <!-- ===============feature-content section ends=============== --> */
+
+/* <!-- ===============Hosting section starts=============== --> */
+.hosting-body {
+    display: flex;
+    align-items: center;
+}
+.hosting-body h3 {
+    font-size: 13px;
+    padding-left: 70px;
+}
+
+
+.hosting-img img {
+    width: 300px;
+}
+
+.cloud-hosting h2 {
+    font-size: 22px;
+}
+
+.cloud-hosting p {
+    font-size: 13px;
+    line-height: 24px;
+}
+
+.manage-hosting ul li {
+    font-size: 13px;
+}
+/* <!-- ===============Hosting section ends=============== --> */
+/* <!-- ===============Search Domain section starts=============== --> */
+.Search-Domain {
+    margin-top: 70px;
+    height: 530px;
+}
+.domain-btn {
+    right: 130px;
+}
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+
+.card-header-text h2 {
+    margin-top: 0px;
+}
+
+.card-section {
+    height: 535px;
+}
+
+
+.card-text p {
+    font-size: 14px;
+    padding-top: 15px;
+}
+
+.card-text h3 {
+    padding-bottom: 10px;
+}
+
+.card-text img {
+    padding: 25px 0px;
+}
+
+.Purchase-body .Purchase-btn {
+    margin-bottom: 20px;
+}
+/* <!-- ===============Card section ends=============== --> */
+/* <!-- ===============Featurers-section starts=============== -->
+  */
+
+.featurers-section {
+    margin-top: 300px;
+    height: 500px;
+}
+
+.featurers-text h3 {
+    font-size: 20px;
+}
+
+.featurers-text p {
+    font-size: 13px;
+}
+/* <!-- ===============Featurers-section section ends=============== -->  */
+
+/* <!-- ===============feedback-section section starts=============== -->  */
+
+.feedback-section {
+    margin-top: 0px;
+    height: 700px;
+}
+
+.feedback-top {
+    margin-top: 80px;
+}
+/* <!-- ===============feedback-section section ends=============== -->  */
+
+
+/* <!-- ===============server-section starts=============== --> */
+
+.server-section {
+    height: 630px;
+}
+
+.server-section .server-body h2 {
+    padding-top: 90px;
+}
+
+.server-section .server-body p {
+    padding-top: 10px;
+}
+
+.server-body .server-btn {
+    margin-bottom: 100px;
+}
+/* <!-- ===============server-section ends=============== --> */
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-section {
+    margin-top: 300px;
+    height: 560px;
+}
+
+.quetions-section .help-text h2 {
+    padding-bottom: 11px;
+}
+
+.quetions-text p {
+    font-size: 14px;
+    line-height: 25px;
+}
+
+
+/* <!-- ===============quetions section ends=============== --> */
+
+
+/* <!-- ===============solution section starts=============== --> */
+
+.solution-text h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.solution-text p {
+    font-size: 14px;
+    line-height: 24px;
+}
+/* <!-- ===============solution section ends=============== --> */
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-2 {
+    padding-left: 50px;
+}
+
+.mail-icon {
+    right: 125px;
+}
+
+.comment {
+    justify-content: space-between;
+    height: 70px;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+
+
+
+}
+
+/*
+################
+               start media screen and (max-width:768px) 
+################
+*/
+ 
+@media (max-width:768px){
+
+
+
+/* ====================Home section starts====================  */
+
+.left-side h1 {
+    font-size: 50px;
+    margin-top: 70px;
+    line-height: 62px;
+}
+
+.left-side p {
+    font-size: 21px;
+}
+
+.header-btn-left {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    align-items: center;
+    margin-bottom: 0px;
+    margin-top: 20px;
+}
+
+.header-btn-left .left-btn {
+    padding: 20px 30px;
+}
+
+.header-btn-left .right-btn {
+    padding: 20px 50px;
+}
+.header-btn-left button a {
+    font-size: 14px;
+}
+
+/* ====================Home section ends====================  */
+/* <!-- ===============feature section starts=============== --> */
+
+.feature-content {
+    height: 200px;
+    margin-top: -160px;
+}
+
+.feature-content .card-image {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0px 15px;
+}
+
+.feature-content .card-image img {
+    padding-left: 0px;
+    padding-top: 0px;
+    position: relative;
+}
+
+.feature-content .icon-1 .text-body p {
+    padding-bottom: 10px;
+}
+
+.feature-content .icon-1 .text-body {
+    margin-top: 0px;
+}
+
+.feature-content .icon-1 .text-body {
+    padding: 0px;
+    text-align: center;
+}
+/* <!-- ===============feature section ends=============== --> */
+
+/* <!-- ===============Hosting section starts=============== --> */
+
+.hosting-body h3 {
+    font-size: 10px;
+    padding-left: 42px;
+    margin-bottom: 0px;
+}
+
+.cloud-hosting h2 {
+    font-size: 20px;
+    padding-bottom: 5px;
+}
+.hosting-body img {
+    position: absolute;
+    padding-left: 0px;
+}
+
+.cloud-hosting p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.manage-hosting ul li {
+    font-size: 9px;
+    padding-bottom: 14px;
+}
+
+/* <!-- ===============Hosting section ends=============== --> */
+/* <!-- ===============Search Domain section starts=============== --> */
+
+.Search-Domain {
+    height: 480px;
+}
+
+.domain-btn {
+    right: 20px;
+}
+
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+
+
+.card-header-text p {
+    margin-bottom: 70px;
+}
+
+.card-text h2 {
+    font-size: 16px;
+    padding-top: 15px;
+}
+
+.card-text-2 h3 {
+    font-size: 45px;
+}
+
+.card-section {
+    height: 495px;
+}
+
+.card-header-text h2 {
+    font-size: 48px;
+}
+
+.card-section .card-body {
+    margin: 0 auto;
+    margin-bottom: 0px;
+}
+
+hr {
+    width: 145px;
+}
+
+.card-text p {
+    font-size: 13px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+.card-text h3 {
+    padding-bottom: 0px;
+}
+
+.card-text img {
+    padding: 10px 0px;
+}
+
+.card-body-2 .Purchase-body .Purchase-btn {
+    font-size: 14px;
+}
+
+.Purchase-body .Purchase-btn {
+    font-size: 14px;
+}
+
+.help-text {
+    margin-top: -35px;
+}
+/* <!-- ===============Card section ends=============== --> */
+/* <!-- ===============Featurers section starts=============== -->  */
+
+.featurers-section {
+    margin-top: 300px;
+    height: 400px;
+}
+
+.help-section {
+    height: 1210px;
+}
+
+.featurers-img img {
+    position: absolute;
+    width: 60px;
+}
+
+.featurers-text {
+    padding-left: 75px;
+}
+
+.featurers-text h3 {
+    font-size: 15px;
+}
+
+.featurers-text p {
+    font-size: 9px;
+}
+
+
+/* <!-- ===============Featurers section ends=============== -->  */
+/* <!-- ===============feedback section starts=============== --> */
+
+.feedback-section {
+    height: 640px;
+}
+
+.feedback-top h2 {
+    padding-bottom: 10px;
+}
+
+.swiper-slide  p {
+    font-size: 18px;
+    padding: 25px 100px;
+    line-height: 30px;
+}
+
+.swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    bottom: var(--swiper-pagination-bottom,80px);
+}
+/* <!-- ===============feedback section ends=============== -->  */
+
+/* <!-- ===============company-logo section starts=============== -->  */
+
+.company-logo {
+    height: 150px;
+}
+
+/* <!-- ===============company-logo section ends=============== -->  */
+
+
+/* <!-- ===============company section starts=============== -->  */
+
+.server-section .server-body h2 {
+    padding-top: 60px;
+}
+
+.server-section .server-body p {
+    padding-top: 5px;
+}
+
+.server-section {
+    height: 593px;
+}
+
+.server-box2 p {
+    font-size: 14px;
+}
+
+.server-box1 h2 {
+    font-size: 28px;
+    padding-top: 40px;
+    padding-bottom: 5px;
+}
+
+.server-box2 h2 {
+    font-size: 28px;
+    padding-top: 40px;
+    padding-bottom: 5px;
+}
+
+.server-box1 h3 {
+    padding-bottom: 20px;
+}
+
+.server-box1 button a {
+    font-size: 14px;
+}
+
+.server-box2 button a {
+    font-size: 14px;
+}
+
+
+/* <!-- ===============company section ends=============== -->  */
+
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-section {
+    height: 500px;
+}
+
+.quetions-text h3 {
+    font-size: 19px;
+    padding-bottom: 0px;
+}
+
+.quetions-text p {
+    font-size: 10px;
+    line-height: 25px;
+    padding-left: 0px;
+}
+
+/* <!-- ===============quetions section ends=============== --> */
+
+/* <!-- ===============solution section starts=============== --> */
+
+.solution-text h2 {
+    font-size: 21px;
+}
+
+.solution-text p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.solution-btn-body .solution-btn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #47495a;
+}
+
+/* <!-- ===============solution section ends=============== --> */
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-section {
+    height: 100%;
+}
+
+
+.s3-container li a {
+    font-size: 14px;
+}
+
+.top-aria p {
+    font-size: 14px;
+    line-height: 24px;
+    padding-top: 25px;
+}
+
+.s3-container {
+    margin: 0 auto;
+    padding: 0px;
+}
+
+.footer-2 {
+    padding-left: 20px;
+}
+
+
+/* .mail-icon {
+    right: 240px;
+} */
+
+.mail-icon {
+    right: 50px;
+}
+
+
+.footer-section .icon-box {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+}
+
+/*
+################
+               start media screen and (max-width:576px) 
+################
+*/
+@media only screen and (max-width: 576px){
+
+
+/* ====================Home section starts====================  */
+
+.home-section {
+    height: 1055px;
+}
+
+.right-side img {
+    margin: 0 auto;
+}
+
+.left-side {
+    text-align: center;
+}
+
+.header-btn-left {
+    align-items: center;
+    margin-top: 45px;
+    position: relative;
+}
+
+
+
+/* .card-3 {
+    width: 264px;
+    margin: 40px auto;
+} */
+
+
+/* ====================Home section ends====================  */
+/* <!-- ===============feature section starts=============== --> */
+
+.card {
+    margin-top: 0px;
+} 
+
+.feature-content .icon-1 .text-body h3 {
+    font-size: 13px;
+    line-height: 21px;
+}
+
+.feature-content .icon-1 .text-body p {
+    font-size: 9px;
+    padding-top: 5px;
+    line-height: 18px;
+}
+/* <!-- ===============feature section ends=============== --> */
+
+/* <!-- ===============Hosting section starts=============== --> */
+
+.hosting-header-text {
+    margin-top: 120px;
+}
+
+.hosting-header-text p {
+    font-size: 15px;
+    padding-top: 15px;
+    line-height: 25px;
+}
+
+.hosting-body h3 {
+    font-size: 14px;
+    padding-left: 55px;
+}
+
+.hosting-body img {
+    padding-left: 12px;
+}
+
+.hosting-img img {
+    display: flex;
+    margin: 0 auto;
+}
+
+.cloud-hosting {
+    text-align: center;
+}
+
+.manage-hosting {
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.manage-hosting ul li {
+    font-size: 14px;
+}
+
+
+
+/* <!-- ===============Hosting section ends=============== --> */
+
+/* <!-- ===============Hosting section starts=============== --> */
+/* <!-- ===============Hosting section ends=============== --> */
+/* <!-- ===============Search Domain section starts=============== --> */
+
+.domain-input {
+    width: 500px;
+    font-size: 14px;
+
+}
+
+.Search-Domain {
+    height: 460px;
+}
+
+.domain-btn {
+    right: 47px;
+    padding: 9px 10px;
+
+}
+
+.domain-prices span {
+    margin: 0px 7px;
+    font-size: 15px;
+}
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+
+
+.card-section {
+    height: 1670px;
+}
+
+.card-header-text p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 20px;
+}
+
+.card-section .card-body {
+    margin: 0 auto;
+    margin-bottom: 50px;
+    width: 350px;
+}
+
+
+
+/* <!-- ===============Card section ends=============== --> */
+/* <!-- ===============featurers section starts=============== -->  */
+
+.featurers-section {
+    margin-top: 110px;
+    height: 500px;
+}
+
+
+
+/* <!-- ===============featurers section ends=============== -->  */
+/* <!-- ===============feedback section starts=============== --> */
+
+.fa-angle-left, .fa-angle-right {
+    font-size: 25px;
+}
+
+.swiper-slide  p {
+    font-size: 18px;
+    padding: 25px 5px;
+    line-height: 28px;
+}
+
+.swiper-body .swiper-button-right, .swiper-button-left {
+    padding: 20px;
+}
+/* <!-- ===============feedback section ends=============== -->  */
+
+/* <!-- ===============company-logo section starts=============== --> */
+
+.company-logo {
+    height: 120px;
+}
+
+.company-logo .slide img {
+    filter: grayscale(100%);
+    opacity: 0.5;
+    transition: all 0.4s ease;
+    width: 90px;
+}
+
+.company-logo .slide {
+    padding: 0px 20px;
+}
+/* <!-- ===============company-logo section ends=============== -->  */
+
+
+/* <!-- ===============server section starts=============== --> */
+
+.server-section {
+    height: 515px;
+}
+
+.server-section .server-body p {
+    font-size: 14px;
+    line-height: 24px;
+    padding-bottom: 15px;
+}
+
+.server-body button a {
+    font-size: 14px;
+}
+
+.server-body .server-btn {
+    padding: 18px 35px;
+    margin-bottom: 70px;
+}
+/* <!-- ===============server section ends=============== -->  */
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-text p {
+    font-size: 10px;
+    line-height: 20px;
+    padding-left: 0px;
+}
+
+
+
+/* <!-- ===============quetions section ends=============== -->  */
+/* <!-- ===============solution section starts=============== --> */
+
+
+.solution {
+    height: 250px;
+}
+.solution-text {
+    text-align: center;
+}
+
+.solution-text p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.solution-text h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.solution-btn-body {
+    justify-content: center;
+    display: flex;
+}
+
+.solution-btn-body .solution-btn {
+    padding: 16px 30px;
+}
+/* <!-- ===============solution section ends=============== --> */
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-input {
+    width: 300px;
+}
+
+.footer-search-box {
+    display: flex;
+    justify-content: center;
+}
+
+.mail-icon {
+    right: 200px;
+}
+
+.icon-box {
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.s3-container h3 {
+    margin-left: 10px;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+
+
+}
+
+/*
+################
+               start media screen and (max-width:500px) 
+################
+*/
+@media only screen and (max-width: 500px){
+
+/* ====================Home section starts====================  */
+
+.home-section {
+    height: 990px;
+}
+
+.left-side p {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.right-side img {
+    margin: 20px auto;
+}
+
+.left-side h1 {
+    font-size: 54px;
+    margin-top: 50px;
+    line-height: 65px;
+}
+
+.card {
+    margin-top: 50px;
+    width: 170px;
+    /* display: flex; */
+}
+
+
+/* ====================Home section ends====================  */
+/* <!-- ===============feature section starts=============== --> */
+
+.home-section {
+    height: 1602px;
+}
+
+.card {
+    width: 330px;
+    margin: 63px auto -16px auto;
+}
+
+.feature-content {
+    height: 815px;
+    margin-top: -740px;
+}
+
+/* <!-- ===============feature section ends=============== --> */
+/* -- ===============Hosting section starts=============== -- */
+.hosting-header-text {
+    margin-top: 130px;
+}
+
+.hosting-header-text p {
+    font-size: 13px;
+    padding-top: 5px;
+    line-height: 23px;
+}
+
+.hosting-body {
+    margin-top: 25px;
+}
+/* -- ===============Hosting section ends=============== -- */
+
+/* <!-- ===============Search Domain section starts=============== --> */
+
+.domain-input {
+    width: 430px;
+    font-size: 10px;
+}
+
+.Search-Domain {
+    height: 420px;
+}
+
+
+.domain-btn {
+    right: 45px;
+}
+
+.domain-prices span {
+    font-size: 14px;
+}
+
+.domain-prices {
+    padding-bottom: 30px;
+}
+
+.domain-prices .fa-check {
+    height: 6px;
+    width: 6px;
+}
+
+.companies {
+    height: 80px;
+}
+
+.header-text p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.header-text h2 {
+    padding-top: 35px;
+}
+
+.slide {
+    padding: 0px 15px;
+}
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+
+.card-section {
+    height: 1650px;
+}
+
+.card-header-text h2 {
+    font-size: 40px;
+}
+
+.card-header-text p {
+    font-size: 13px;
+    line-height: 23px;
+    margin-top: 10px;
+}
+/* <!-- ===============Card section ends=============== --> */
+/* <!-- ===============featurers section starts=============== -->  */
+
+.featurers-section {
+    margin-top: 110px;
+    height: 460px;
+}
+
+.help-text h2 {
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.help-text p {
+    font-size: 14px;
+    padding-bottom: 40px;
+}
+
+
+/* <!-- ===============featurers section ends=============== -->  */
+
+/* <!-- ===============feedback section starts=============== --> */
+
+.top-text h2 {
+    padding-top: 80px;
+
+}
+
+.feedback-top p {
+    font-size: 13px;
+    color: #6b7c93;
+}
+
+/* <!-- ===============feedback section ends=============== --> */
+/* -- ===============server section starts=============== -- */
+
+.server-section {
+    height: 970px;
+}
+
+.server-section .server-body h2 {
+    padding-top: 90px;
+    font-size: 30px;
+}
+
+
+.server-section .server-body p {
+    font-size: 13px;
+    line-height: 23px;
+    padding-bottom: 10px;
+}
+
+.server-box1 {
+    width: 350px;
+    margin: 0 auto;
+}
+
+.server-box2 {
+    width: 350px;
+    margin: 50px auto;
+}
+
+/* -- ===============server section starts=============== -- */
+
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-section {
+    height: 800px;
+}
+
+.quetions-section .help-text h2 {
+    font-size: 32px;
+}
+
+.quetions-section .help-text p {
+    font-size: 15px;
+    padding-bottom: 35px;
+    line-height: 25px;
+}
+
+.quetions-text {
+    text-align: center;
+}
+
+.quetions-text h3 {
+    font-size: 21px;
+    padding-bottom: 5px;
+}
+
+.quetions-text p {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+/* <!-- ===============quetions section ends=============== --> */
+
+/* <!-- ===============solution section starts=============== --> */
+
+.solution .solution-text {
+    display: inline;
+    text-align: center;
+}
+
+.solution-text h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.solution-text p {
+    font-size: 13px;
+    line-height: 23px;
+}
+
+/* <!-- ===============solution section ends=============== --> */
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-input {
+    width: 253px;
+}
+
+.s3-container h3 {
+    margin-left: 0px;
+}
+
+.footer-2 {
+    padding-left: 73px;
+}
+
+.s3-container {
+    padding-left: 40px;
+}
+
+.footer-input {
+    width: 234px;
+    margin-left: -20px;
+}
+
+.mail-icon {
+    right: 60px;
+}
+
+.footer-section .icon-box {
+    text-align: left;
+}
+
+.comment p {
+    font-size: 10px;
+}
+
+.comment {
+    height: 50px;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+ 
+}
+
+
+/*
+################
+               start media screen and (max-width:481px) 
+################
+*/
+ 
+@media (max-width:481px){
+
+
+/* ====================Home section starts====================  */
+
+.left-side h1 {
+    font-size: 47px;
+    line-height: 57px;
+}
+/* ====================Home section ends====================  */
+
+
+/* <!-- ===============Search Domain section starts=============== --> */
+
+.domain-input::placeholder{
+  font-size: 14px;
+}
+
+.domain-btn {
+    right: 35px;
+}
+/* <!-- ===============Search Domain section ends=============== --> */
+/* ====================feedback section starts====================  */
+
+.feedback-top p {
+    font-size: 12px;
+}
+
+.swiper-slide  p {
+    font-size: 17px;
+}
+/* ====================feedback section ends====================  */
+
+/* ====================server section starts====================  */
+
+.server-section .server-body p {
+    font-size: 12px;
+    line-height: 22px;
+}
+/* ====================server section ends====================  */
+
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.mail-icon {
+    right: 60px;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+}
+
+/*
+################
+               start media screen and (max-width:400px) 
+################
+*/
+ 
+@media (max-width:400px){
+/* ====================Home section starts====================  */
+
+.left-side h1 {
+    font-size: 45px;
+    line-height: 55px;
+}
+
+.left-side p {
+    font-size: 21px;
+}
+
+.header-btn-left button a {
+    font-size: 11px;
+}
+
+.header-btn-left .left-btn {
+    padding: 15px 25px;
+}
+
+.header-btn-left .right-btn {
+    padding: 15px 35px;
+}
+
+
+/* ====================Home section ends====================  */
+/* <!-- ===============feature section starts=============== --> */
+
+.feature-content {
+    height: 810px;
+    margin-top: -780px;
+}
+/* <!-- ===============feature section ends=============== --> */
+
+/* ====================feedback section starts====================  */
+
+/* ====================hosting section starts====================  */
+
+
+.hosting-header-text h2 {
+    font-size: 28px;
+    color: #47495a;
+    font-weight: 700;
+}
+
+.hosting-header-text p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.hosting-body h3 {
+    font-size: 12px;
+    padding-left: 38px;
+}
+
+.hosting-body img {
+    padding-left: 0px;
+}
+
+.cloud-hosting h2 {
+    font-size: 28px;
+}
+/* ====================hosting section ends====================  */
+/* ====================feedback section ends====================  */
+
+
+/* <!-- ===============Search Domain section starts=============== --> */
+
+.domain-input {
+    width: 350px;
+    font-size: 10px;
+}
+
+.domain-prices span {
+    font-size: 10px;
+}
+
+.domain-prices span {
+    margin: 0px 5px;
+}
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+
+.card-header-text h2 {
+    font-size: 34px;
+}
+.card-header-text p {
+    font-size: 10px;
+    line-height: 20px;
+    margin-top: 10px;
+}
+/* <!-- ===============Card section ends=============== --> */
+/* <!-- ===============featurers section starts=============== -->  */
+
+.help-text h2 {
+    font-size: 26px;
+    padding-bottom: 0px;
+}
+
+.help-text p {
+    font-size: 12px;
+}
+
+.featurers-text h3 {
+    font-size: 12px;
+}
+
+.featurers-text p {
+    font-size: 9px;
+}
+
+.featurers-img img {
+    width: 50px;
+}
+
+.featurers-text {
+    padding-left: 60px;
+}
+/* <!-- ===============featurers section ends=============== -->  */
+
+/* <!-- ===============feedback section starts=============== --> */
+
+.feedback-top p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.swiper-slide  p {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+
+/* <!-- ===============feedback section ends=============== --> */
+
+/* <!-- ===============server section starts=============== --> */
+
+.server-section .server-body h2 {
+    padding-top: 70px;
+    font-size: 27px;
+}
+
+.server-section .server-body p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+.server-body .server-btn {
+    padding: 15px 30px;
+}
+
+/* <!-- ===============server section ends=============== --> */
+
+
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-section .help-text h2 {
+    font-size: 28px;
+}
+
+.quetions-section .help-text p {
+    font-size: 12px;
+    padding-bottom: 25px;
+    line-height: 23px;
+}
+
+.quetions-section {
+    height: 850px;
+}
+
+
+
+/* <!-- ===============quetions section ends=============== --> */
+
+
+
+/* <!-- ===============solution section starts=============== --> */
+
+.solution-text h2 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.solution-text p {
+    font-size: 10px;
+    line-height: 20px;
+}
+
+/* <!-- ===============solution section ends=============== --> */
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-input {
+    width: 205px;
+}
+
+.mail-icon {
+    right: 45px;
+}
+
+.footer-section .icon-box {
+    text-align: center;
+}
+
+/* <!-- ===============Footer section ends=============== --> */
+
+}
+
+/*
+################
+               start media screen and (max-width:361px) 
+################
+*/
+ 
+@media (max-width:361px){
+
+ /* ====================Home section starts====================  */
+
+ .left-side h1 {
+    font-size: 40px;
+    line-height: 50px;
+}
+
+.left-side p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+/* ====================Home section ends====================  */
+/* <!-- ===============feature section starts=============== --> */
+.hosting-body h3 {
+    font-size: 9px;
+    padding-left: 35px;
+}
+
+.hosting-header-text h2 {
+    font-size: 26px;
+    color: #47495a;
+    font-weight: 700;
+}
+
+.hosting-header-text p {
+    font-size: 9px;
+    line-height: 20px;
+}
+
+/* <!-- ===============feature section ends=============== --> */
+/* <!-- ===============Search Domain section starts=============== --> */
+.domain-btn {
+    right: 20px;
+}
+
+.domain-prices span {
+    font-size: 9px;
+}
+
+.domain-prices .fa-check {
+    height: 4px;
+    width: 4px;
+}
+
+.domain-prices {
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* <!-- ===============Search Domain section ends=============== --> */
+/* <!-- ===============Card section starts=============== --> */
+.card-header-text h2 {
+    font-size: 31px;
+}
+
+.card-header-text p {
+    font-size: 9px;
+    line-height: 19px;
+}
+
+.card-section .card-body {
+    margin: 0 auto;
+    margin-bottom: 50px;
+    width: 300px;
+}
+
+
+/* <!-- ===============Card section ends=============== --> *
+
+/* <!-- ===============featurers section starts=============== -->  */
+.help-text p {
+    font-size: 10px;
+}
+
+.help-text h2 {
+    font-size: 23px;
+    padding-bottom: 0px;
+}
+
+/* <!-- ===============featurers section ends=============== -->  */
+
+/* <!-- ===============feedback section starts=============== --> */
+
+.feedback-top p {
+    font-size: 9px;
+    line-height: 19px;
+}
+
+/* <!-- ===============feedback section ends=============== --> */
+
+
+/* <!-- ===============server section starts=============== --> */
+
+
+.server-section .server-body h2 {
+    padding-top: 66px;
+    font-size: 24px;
+}
+
+.server-section .server-body p {
+    font-size: 9px;
+    line-height: 19px;
+}
+
+.server-box1 {
+    width: 300px;
+}
+
+.server-box2 {
+    width: 300px;
+}
+
+/* <!-- ===============server section ends=============== --> */
+
+/* <!-- ===============quetions section starts=============== --> */
+
+.quetions-section .help-text h2 {
+    font-size: 25px;
+}
+
+.quetions-section .help-text p {
+    font-size: 11px;
+    padding-bottom: 25px;
+    line-height: 21px;
+}
+
+.help-text {
+    margin-top: -80px;
+}
+
+.quetions-text p {
+    font-size: 12px;
+    line-height: 22px;
+}
+
+.quetions-section {
+    height: 800px;
+}
+/* <!-- ===============quetions section ends=============== --> */
+
+
+/* <!-- ===============solution section starts=============== --> */
+
+.solution-text h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.solution-text p {
+    font-size: 9px;
+    line-height: 19px;
+}
+/* <!-- ===============solution section ends=============== --> */
+
+/* <!-- ===============Footer section starts=============== --> */
+
+.footer-input {
+    width: 170px;
+}
+
+.mail-icon {
+    right: 50px;
+}
+
+.s3-container {
+    padding-left: 35px;
+}
+
+.comment p {
+    font-size: 9px;
+}
+/* <!-- ===============Footer section ends=============== --> */
+
+}
+
+/*
+################
+               start media screen and (max-width:323px) 
+################
+*/
+@media screen and (max-width:323px){
+
+ 
+}
+
+
+ /* <!-- ===============header section starts=============== --> */
+ /* <!-- ===============need business section starts=============== --> */
+ /* <!-- ===============feedback section starts=============== --> */
+ /* ===============video section starts=============== */
+ /* ===============Markating section starts=============== */
+ /* <!-- ===============features section starts=============== --> */
+ /* <!-- ===============card section starts=============== --> */
+ /* <!-- ===============swiper section starts=============== --> */
+ /* <!-- <!===============faq section starts===============> --> */
+/* <!-- <!===============get app section starts===============> --> */
+/* <!-- <!===============footer section  starts here===============> --> */
